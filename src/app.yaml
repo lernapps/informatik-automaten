@@ -7,11 +7,11 @@ title:
 intro:
   de: >-
     Die Klasse 6b baut für ihr Schulfest einen Saftautomaten aus einem Karton. Jona sitzt drin und ist der Automat,
-    Mia kauft, Selin schreibt den Plan. Du spielst mit und lernst, was sich ein Automat merkt und wie man ihn als
+    Mia kauft, Selin schreibt den Plan. Ein Saft kostet 2 €. Du spielst mit und lernst, was sich ein Automat merkt und wie man ihn als
     Zustandsdiagramm zeichnet.
   en: >-
     Class 6b is building a juice machine out of a cardboard box for their school fair. Jona sits inside and is the
-    machine, Mia buys, and Selin writes the plan. You join in and learn what a machine remembers and how to draw it as
+    machine, Mia buys, and Selin writes the plan. A juice costs €2. You join in and learn what a machine remembers and how to draw it as
     a state diagram.
 languages: [de, en]
 chapters: [alltag, entwerfen]
